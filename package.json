@@ -1,0 +1,31 @@
+{
+  "name": "discord-economy-bot",
+  "version": "1.0.0",
+  "description": "A Discord economy bot with balance, daily rewards, coinflip, and more",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "economy",
+    "game",
+    "discord.js"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "canvas": "^2.11.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.9.0"
+  }
+}
